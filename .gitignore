@@ -1,2 +1,5 @@
 # Environment variables
 .env
+
+# Application dependencies
+node_modules/
